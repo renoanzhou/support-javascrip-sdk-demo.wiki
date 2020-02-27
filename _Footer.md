@@ -1,1 +1,1 @@
-test
+[直播JS-SDK文档](http://dev.polyv.net/2019/liveproduct/l-sdk/web-sdk/)
